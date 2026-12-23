@@ -1,0 +1,11 @@
+{
+  "name": "codex",
+  "displayName": "OpenAI Codex CLI",
+  "description": "Use OpenAI Codex CLI from Antigravity to delegate coding tasks, run non-interactive code reviews, and get a second opinion on changes.",
+  "version": "1.0.0",
+  "suggestedPrompts": [
+    "Ask Codex to review my current git diff",
+    "Delegate a refactoring task to Codex CLI",
+    "Check if OpenAI Codex CLI is installed and authenticated"
+  ]
+}
